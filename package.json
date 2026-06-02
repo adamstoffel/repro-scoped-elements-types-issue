@@ -1,0 +1,17 @@
+{
+  "name": "repro-scoped-elements-types-issue",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@open-wc/scoped-elements": "^3.0.9",
+    "lit": "^3.3.3",
+    "typescript": "^5.9.3"
+  }
+}
